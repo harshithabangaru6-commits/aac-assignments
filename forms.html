@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+</head>
+<body>
+
+  <h1>Student Registration</h1>
+
+  <form action="#" method="post" autocomplete="on">
+
+    <h3>Personal Information</h3>
+
+    <label for="firstname">First Name *</label><br>
+    <input type="text" id="firstname" name="firstname" placeholder="e.g. Harshitha"
+      required minlength="2" maxlength="50"><br><br>
+
+    <label for="lastname">Last Name *</label><br>
+    <input type="text" id="lastname" name="lastname" placeholder="e.g. Bangaru"
+      required minlength="2" maxlength="50"><br><br>
+
+    <label for="dob">Date of Birth *</label><br>
+    <input type="date" id="dob" name="dob" min="1990-01-01" max="2010-12-31" required><br><br>
+
+    <label for="age">Age</label><br>
+    <input type="number" id="age" name="age" placeholder="18" min="16" max="40"><br><br>
+
+    <label for="gender">Gender</label><br>
+    <select id="gender" name="gender">
+      <option value="" disabled selected>Select gender</option>
+      <option value="female">Female</option>
+      <option value="male">Male</option>
+      <option value="other">Other</option>
+    </select><br><br>
+
+    <h3>Contact Details</h3>
+
+    <label for="email">Email *</label><br>
+    <input type="email" id="email" name="email" placeholder="you@example.com" required><br><br>
+
+    <label for="phone">Phone Number</label><br>
+    <input type="tel" id="phone" name="phone" placeholder="+91 XXXXXXXXXX"><br><br>
+
+    <h3>Academic Details</h3>
+
+    <label for="college">College *</label><br>
+    <select id="college" name="college" required>
+      <option value="" disabled selected>Select college</option>
+      <option value="griet">GRIET</option>
+      <option value="glec">GLEC</option>
+      <option value="cbit">CBIT</option>
+      <option value="mgit">MGIT</option>
+      <option value="other">Other</option>
+    </select><br><br>
+
+    <label for="year">Year of Study</label><br>
+    <select id="year" name="year">
+      <option value="1">1st Year</option>
+      <option value="2">2nd Year</option>
+      <option value="3">3rd Year</option>
+      <option value="4">4th Year</option>
+    </select><br><br>
+
+    <label for="roll">Roll Number</label><br>
+    <input type="text" id="roll" name="roll" placeholder="e.g. 22B91A0501"
+      minlength="10" maxlength="12"><br><br>
+
+    <label for="comment"><b>Comment</b></label><br>
+    <textarea id="comment" name="comment" rows="4" cols="40"
+      placeholder="Tell us a little about yourself..." maxlength="300"></textarea><br><br>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+
+  </form>
+
+  <footer>
+    <p>Contact me at <a href="mailto:harshithabangaru6@gmail.com">harshithabangaru6@gmail.com</a></p>
+  </footer>
+
+</body>
+</html>
